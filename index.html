@@ -145,8 +145,6 @@ img.mk { display: block; flex-shrink: 0; }
 .ph { position: relative; overflow: hidden; background: linear-gradient(155deg, #102035 0%, #0B1626 58%, #132823 100%); border: 1px solid var(--line); }
 .dark .ph, .hero .ph { border-color: var(--line-dark); }
 .ph > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-.ph > img.grade { filter: saturate(.62) contrast(1.06) brightness(.84); }
-.ph .veil { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to top, rgba(11, 22, 38, .55), rgba(11, 22, 38, .1) 50%, rgba(11, 22, 38, .25)); }
 .hero-photo .ph { flex: 1; min-height: 340px; }
 .cap { margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.7; color: var(--ink-3); }
 .hero .cap, .dark .cap { border-color: var(--line-dark); color: #A9B6C6; }
@@ -331,7 +329,7 @@ br.sp { display: none; }
   .sec { padding-top: 80px; padding-bottom: 80px; }
   .hero-main { grid-template-columns: 1fr; gap: 40px; padding-top: 56px; padding-bottom: 56px; }
   .hero-photo { border-left: 0; padding-left: 0; }
-  .hero-photo .ph { min-height: 0; aspect-ratio: 16 / 9; }
+  .hero-photo .ph { min-height: 0; aspect-ratio: 1090 / 1270; max-width: 560px; }
   .quick ul { grid-template-columns: 1fr; }
   .quick li + li { border-left: 0; border-top: 1px solid var(--line-dark); }
   .quick a { padding-left: 0; padding-right: 0; }
@@ -461,10 +459,9 @@ br.sp { display: none; }
         <div class="hero-photo">
           <figure>
             <div class="ph">
-              <img class="grade" src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="机が並ぶ教室（イメージ写真）" width="1400" height="1050" loading="eager" onerror="this.remove()">
-              <div class="veil" aria-hidden="true"></div>
+              <img src="assets/photos/hero-materials.jpg" alt="自社で開発した3D防災学習教材の画面。おうち編・通学路編・保育室編・完全避難チャレンジ" width="1090" height="1270" loading="eager">
             </div>
-            <figcaption class="cap">写真はイメージです</figcaption>
+            <figcaption class="cap">講義で使う自社開発の3D防災学習教材</figcaption>
           </figure>
         </div>
       </div>
@@ -607,9 +604,9 @@ br.sp { display: none; }
             <div class="svc-fig">
               <figure>
                 <div class="ph">
-                  <img class="grade" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="明るいオフィスの室内（イメージ写真）" width="1400" height="1050" loading="lazy" onerror="this.remove()">
+                  <img src="assets/photos/bcp72.jpg" alt="保育所72時間シミュレーションの画面。2階建ての保育園の見取り図に、子どもと職員がいる様子" width="1200" height="900" loading="lazy">
                 </div>
-                <figcaption class="cap">写真はイメージです</figcaption>
+                <figcaption class="cap">自社開発の教材「保育所72時間シミュレーション」</figcaption>
               </figure>
             </div>
           </div>
@@ -763,10 +760,10 @@ br.sp { display: none; }
             <dd>米国の個人情報の保護に関する制度は、個人情報保護委員会の「外国における個人情報の保護に関する制度等の調査」で確かめられます（<a href="https://www.ppc.go.jp/" target="_blank" rel="noopener">個人情報保護委員会のサイト</a>）。</dd></div>
           <div><dt>アクセス解析</dt><dd>このページの利用状況を知るため、Google LLC の Google アナリティクスを使っています。Cookie などを使い、見たページ、使っている端末・ブラウザの種類、おおよその地域などの情報が、個人を特定しない形で同社に送られます。</dd>
             <dd>同社による情報の扱いは「<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>」をご覧ください。ブラウザの Cookie を無効にするか、「<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">Google アナリティクス オプトアウト アドオン</a>」を使うと、送信を止められます。</dd></div>
-          <div><dt>外部から読み込むもの</dt><dd>表示のため、文字（Google Fonts）と一部の写真（Unsplash）を外部から読み込んでおり、その際に IP アドレスなどの通信情報が各サービスに送られます。</dd></div>
+          <div><dt>外部から読み込むもの</dt><dd>表示のため、文字（Google Fonts）を外部から読み込んでおり、その際に IP アドレスなどの通信情報がそのサービスに送られます。</dd></div>
           <div><dt>開示・訂正・削除</dt><dd>ご本人からのお申し出には、ご本人であることを確認したうえで、すみやかに対応します。お問い合わせフォームからご連絡ください。</dd></div>
         </dl>
-        <p class="pp-date">2026年12月10日 改定</p>
+        <p class="pp-date">2026年12月19日 改定</p>
       </div>
     </section>
   </main>
